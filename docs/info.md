@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Template example design; will be replaced by our project.
 
 ## How to test
 
-Explain how to use your project
+Run the cocotb tests in test/ with make.
 
 ## External hardware
 
