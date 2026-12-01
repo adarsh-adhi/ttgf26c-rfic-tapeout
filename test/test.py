@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-# cocotb tests for the GPS-style C/A code generator (tt_um_example).
+# cocotb tests for the GPS-style C/A code generator (tt_um_adarsh_gnss_ca).
 #
 # PHASE and REF_OCTAL come from the GPS interface specification
 # (IS-GPS-200, code phase assignments table).
