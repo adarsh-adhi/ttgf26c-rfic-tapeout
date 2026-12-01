@@ -1,43 +1,17 @@
-![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
+# GPS C/A code generator (Tiny Tapeout GF180MCU, TTGF26c)
 
-# Tiny Tapeout Verilog Project Template
+A digital generator for the GPS C/A (Gold) spreading code, built for the IEEE RF IC Design Micro-Specialization tape-out track.
 
-- [Read the documentation for project](docs/info.md)
+Pick any of the 32 satellite numbers (PRN 1 to 32) on five input pins. The chip outputs that satellite's 1023-chip code, an epoch marker, and the code spread with a data bit (direct-sequence spread spectrum). The chip rate is selectable, and at a 10.23 MHz clock with RATE = 01 it is the real GPS rate of 1.023 Mchip/s.
 
-## What is Tiny Tapeout?
+- Design details, pin map and test plan: [docs/info.md](docs/info.md)
+- Tests: `cd test && make` (cocotb + Icarus; checks all 32 PRNs against a Python model and the published GPS table)
+- Top module: `tt_um_adarsh_gnss_ca`, 1x1 tile, GF180MCU
 
-Tiny Tapeout is an educational project that aims to make it easier and cheaper than ever to get your digital and analog designs manufactured on a real chip.
+## Credits
 
-To learn more and get started, visit https://tinytapeout.com.
+- Design, RTL and verification: Adarsh S
+- Team members: Adarsh S, <name>, <name>
+- AI assistance: Claude (Anthropic) was used to help write and review the RTL and test bench. The design was checked by simulation against the published GPS C/A code table.
 
-## Set up your Verilog project
-
-1. Add your Verilog files to the `src` folder.
-2. Edit the [info.yaml](info.yaml) and update information about your project, paying special attention to the `source_files` and `top_module` properties. If you are upgrading an existing Tiny Tapeout project, check out our [online info.yaml migration tool](https://tinytapeout.github.io/tt-yaml-upgrade-tool/).
-3. Edit [docs/info.md](docs/info.md) and add a description of your project.
-4. Adapt the testbench to your design. See [test/README.md](test/README.md) for more information.
-
-The GitHub action will automatically build the ASIC files using [LibreLane](https://www.zerotoasiccourse.com/terminology/librelane/).
-
-## Enable GitHub actions to build the results page
-
-- [Enabling GitHub Pages](https://tinytapeout.com/faq/#my-github-action-is-failing-on-the-pages-part)
-
-## Resources
-
-- [FAQ](https://tinytapeout.com/faq/)
-- [Digital design lessons](https://tinytapeout.com/digital_design/)
-- [Learn how semiconductors work](https://tinytapeout.com/siliwiz/)
-- [Join the community](https://tinytapeout.com/discord)
-- [Build your design locally](https://www.tinytapeout.com/guides/local-hardening/)
-
-## What next?
-
-- [Submit your design to the next shuttle](https://app.tinytapeout.com/).
-- Edit [this README](README.md) and explain your design, how it works, and how to test it.
-- Share your project on your social network of choice:
-  - LinkedIn [#tinytapeout](https://www.linkedin.com/search/results/content/?keywords=%23tinytapeout) [@TinyTapeout](https://www.linkedin.com/company/100708654/)
-  - Mastodon [#tinytapeout](https://chaos.social/tags/tinytapeout) [@matthewvenn](https://chaos.social/@matthewvenn)
-  - X (formerly Twitter) [#tinytapeout](https://twitter.com/hashtag/tinytapeout) [@tinytapeout](https://twitter.com/tinytapeout)
-  - Bluesky [@tinytapeout.com](https://bsky.app/profile/tinytapeout.com)
-
+Built from the [Tiny Tapeout GF180MCU template](https://github.com/TinyTapeout/ttgf-verilog-template).
