@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "GPS C/A code generator"      # Project title
-  author:       "Adarsh"      # Your name
+  author:       "Adarsh S"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "This project generates the GPS C/A code for a chosen satellite PRN (1 to 32)"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
