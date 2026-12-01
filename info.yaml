@@ -1,11 +1,11 @@
 # Tiny Tapeout project information
 project:
-  title:        "RFIC Tape-out Smoke Test"      # Project title
+  title:        "GPS C/A code generator"      # Project title
   author:       "Adarsh"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "Template smoke test for TTGF26c"      # One line description of what your project does
+  description:  "This project generates the GPS C/A code for a chosen satellite PRN (1 to 32)"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
-  clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
+  clock_hz:     10230000      # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 340x160 uM.
   tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
@@ -23,34 +23,34 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: "A0"
-  ui[1]: "A1"
-  ui[2]: "A2"
-  ui[3]: "A3"
-  ui[4]: "A4"
-  ui[5]: "A5"
-  ui[6]: "A6"
-  ui[7]: "A7"
+  ui[0]: "PRN_SEL0"
+  ui[1]: "PRN_SEL1"
+  ui[2]: "PRN_SEL2"
+  ui[3]: "PRN_SEL3"
+  ui[4]: "PRN_SEL4"
+  ui[5]: "DATA"
+  ui[6]: "RATE0"
+  ui[7]: "RATE1"
 
   # Outputs
-  uo[0]: "SUM0"
-  uo[1]: "SUM1"
-  uo[2]: "SUM2"
-  uo[3]: "SUM3"
-  uo[4]: "SUM4"
-  uo[5]: "SUM5"
-  uo[6]: "SUM6"
-  uo[7]: "SUM7"
+  uo[0]: "CODE"
+  uo[1]: "SPREAD"
+  uo[2]: "CHIP_TICK"
+  uo[3]: "EPOCH"
+  uo[4]: "G1_OUT"
+  uo[5]: "G2_OUT"
+  uo[6]: "EPOCH_TOGGLE"
+  uo[7]: ""
 
   # Bidirectional pins
-  uio[0]: "B0"
-  uio[1]: "B1"
-  uio[2]: "B2"
-  uio[3]: "B3"
-  uio[4]: "B4"
-  uio[5]: "B5"
-  uio[6]: "B6"
-  uio[7]: "B7"
+  uio[0]: ""
+  uio[1]: ""
+  uio[2]: ""
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
 
 # Do not change!
 yaml_version: 6
