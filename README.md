@@ -11,7 +11,7 @@ Pick any of the 32 satellite numbers (PRN 1 to 32) on five input pins. The chip 
 ## Credits
 
 - Design, RTL and verification: Adarsh S
-- Team members: Adarsh S, Naveen S Babu, <name>
+- Team members: Adarsh S, Naveen S Babu, <amrutham__>
 - AI assistance: Claude (Anthropic) was used to help write and review the RTL and test bench. The design was checked by simulation against the published GPS C/A code table.
 
 Built from the [Tiny Tapeout GF180MCU template](https://github.com/TinyTapeout/ttgf-verilog-template).
