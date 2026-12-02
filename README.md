@@ -11,6 +11,7 @@ Pick any of the 32 satellite numbers (PRN 1 to 32) on five input pins. The chip 
 ## Credits
 
 - Design, RTL and verification: Adarsh S
+- Independent test run on own laptop (Windows/WSL) and documentation: Naveen S Babu, Amrutha M
 - Team members: Adarsh S, Naveen S Babu, Amrutha M
 - AI assistance: Claude (Anthropic) was used to help write and review the RTL and test bench. The design was checked by simulation against the published GPS C/A code table.
 
